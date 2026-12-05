@@ -1,0 +1,203 @@
+.trips-main {
+    width: 840px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.trips-main section,
+.trips-main article,
+.trips-main p {
+    margin: 0;
+    padding: 0;
+}
+
+.trips-main h1,
+.trips-main h2 {
+    position: static;
+    width: auto;
+    opacity: 1;
+    background-color: transparent;
+}
+
+.trips-hero {
+    background-color: var(--accent1-color);
+    color: #ffffff;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.trips-main .trips-hero h1 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding: 0;
+}
+
+.trips-main .trips-hero p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #0cbaff;
+    color: #111111;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 1rem 2rem;
+}
+
+.trips-main .trips-showcase {
+    margin-bottom: 2.5rem;
+}
+
+.trips-main .trips-showcase h2 {
+    text-align: center;
+    background-color: var(--accent1-color);
+    color: #ffffff;
+    padding: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.trips-main .trip-card {
+    position: static;
+    background: #ffffff;
+    color: var(--accent1-color);
+    border: 1px solid #dce3ea;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-card-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.badge {
+    align-self: flex-start;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.25rem 0.55rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.badge.beginner {
+    background-color: #d8f3dc;
+    color: #1b4332;
+}
+
+.badge.intermediate {
+    background-color: #ffe8d6;
+    color: #7f4f24;
+}
+
+.badge.advanced {
+    background-color: #ffccd5;
+    color: #800f2f;
+}
+
+.trip-card h3 {
+    margin: 0.5rem 0 1rem;
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+}
+
+.trips-main .trip-card p {
+    font-size: 15px;
+    line-height: 1.45;
+    margin-bottom: 1rem;
+}
+
+.trip-highlights {
+    margin-top: auto;
+    padding-left: 1.1rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: var(--accent1-color);
+}
+
+.trips-main .trips-schedule-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    align-items: start;
+    margin-bottom: 2rem;
+}
+
+.trips-main .table-container h2 {
+    background-color: var(--accent1-color);
+    color: #ffffff;
+    padding: 8px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    font-size: 0.88rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.trips-table th,
+.trips-table td {
+    padding: 0.65rem 0.7rem;
+    text-align: left;
+    border-bottom: 1px solid #dce3ea;
+}
+
+.trips-table thead th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: #f4f8fb;
+}
+
+.custom-contact-card {
+    background-color: #f0f5fa;
+    border-left: 5px solid var(--primary-color);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.custom-contact-card h3 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    margin-bottom: 0.75rem;
+}
+
+.trips-main .custom-contact-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 0.85rem;
+}
+
+.trips-main .custom-contact-card a {
+    padding: 10px;
+    text-decoration: none;
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
